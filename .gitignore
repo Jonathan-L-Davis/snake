@@ -1,0 +1,10 @@
+/*
+!res/
+res/shaders/
+!snakes/
+!src/
+
+!build.sh
+!config.xml
+!.gitignore
+!README.md

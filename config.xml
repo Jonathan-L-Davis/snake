@@ -1,0 +1,7 @@
+<config>
+    <general>
+        <display-name>snake competition</display-name>
+    </general>
+    <atlas file="res/atlas.xml"/>
+    <snake file="snakes/comp.xml"/>
+</config>
